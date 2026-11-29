@@ -1,0 +1,25 @@
+# Generated data: anyone can recreate it exactly by running the pipeline
+# (fixed random seed), so we don't bloat the repo with it.
+data/raw/*.csv
+data/clean/*.csv
+data/rejected/*.csv
+data/*.db
+# Keep the empty folders so the structure is visible on GitHub.
+!data/**/.gitkeep
+
+# outputs/ IS committed on purpose, so the charts show up in the README.
+
+# Python clutter
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Virtual environments
+venv/
+.venv/
+
+# Editor / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

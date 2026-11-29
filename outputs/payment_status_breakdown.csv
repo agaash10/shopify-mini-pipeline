@@ -1,0 +1,4 @@
+payment_status,orders,pct_of_orders,order_value
+paid,4371,88.2,1188906.44
+pending,329,6.6,93086.91
+failed,255,5.1,70017.64
